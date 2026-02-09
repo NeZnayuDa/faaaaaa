@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#37312A;
+}
+
+.filim {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.filim div {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 200px;
+    box-shadow: 0 4px 6px rgba(237, 237, 237, 0.1);
+    transition: transform 0.3s;
+}
+
+.filim img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.filim h2 {
+    font-size: 18px;
+    margin: 10px;
+}
+
+.filim p {
+    font-size: 14px;
+    margin: 10px;
+    color: #000000;
+}
