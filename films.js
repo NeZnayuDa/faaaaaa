@@ -405,8 +405,6 @@ var films = [
    },
 ];
 
-var films = [ BOBUR ];
-
 const filmsContainer = document.getElementById("films");
 
 films.slice(0, 8).forEach(film => {
